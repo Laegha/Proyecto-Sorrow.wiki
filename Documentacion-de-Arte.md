@@ -8,13 +8,25 @@ https://miro.com/welcomeonboard/U3dkODhjN3pWRUNYVzA4UmRuRXpZelR0RDNZMEFxdWRjRDV6
 ## Lista de arte
 
 
-personajes
+personajes:
+
+Depresion (diferentes facetas)
+
+brazos personaje principal (no cuerpo)
+
+personajes que ayudan al personaje principal (Fantasmitas)
 
 props
 
-escenario
+escenario:
 
-vehiculos
+Ciudad Faceta 1
+
+Cuarto protagonista faceta 2
+
+paisaje oscuro faceta 3
+
+
 
 
 ## Hoja de arte 
