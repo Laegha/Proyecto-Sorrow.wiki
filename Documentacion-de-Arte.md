@@ -20,11 +20,11 @@ props
 
 escenario:
 
-> Ciudad Faceta 1
+> Ciudad etapa 1
 
-> Cuarto protagonista faceta 2
+> Cuarto protagonista etapa 2
 
-> paisaje oscuro faceta 3
+> paisaje oscuro etapa 3
 
 
 
