@@ -1,7 +1,4 @@
 
-# Documentacion de Arte
- 
-
 ## Mood Board
  
  
