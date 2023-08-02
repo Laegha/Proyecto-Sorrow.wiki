@@ -25,3 +25,11 @@ Calcular horas disponibles, Presupuesto horas - Estimacion = llego o no llego
 30hs primer entrega
 
 30hs entrega final
+
+## Diagrama de Gantt
+
+
+
+## kanban
+
+hacknplan.com
