@@ -10,21 +10,21 @@ https://miro.com/welcomeonboard/U3dkODhjN3pWRUNYVzA4UmRuRXpZelR0RDNZMEFxdWRjRDV6
 
 personajes:
 
-Depresion (diferentes facetas)
+> Depresion (diferentes facetas)
 
-brazos personaje principal (no cuerpo)
+> brazos personaje principal (no cuerpo)
 
-personajes que ayudan al personaje principal (Fantasmitas)
+> personajes que ayudan al personaje principal (Fantasmitas)
 
 props
 
 escenario:
 
-Ciudad Faceta 1
+> Ciudad Faceta 1
 
-Cuarto protagonista faceta 2
+> Cuarto protagonista faceta 2
 
-paisaje oscuro faceta 3
+> paisaje oscuro faceta 3
 
 
 
