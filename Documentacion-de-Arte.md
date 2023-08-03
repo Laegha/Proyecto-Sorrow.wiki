@@ -28,10 +28,12 @@ escenario:
 > > Auto 1
 > > Auto 2
 > > Semaforo
+
 > Cuarto protagonista etapa 2
 > > Cama
 > > Escritorio
 > > Foto ex con y sin depresion
+
 > paisaje oscuro etapa 3
 > > Piedras
 > > Arboles
