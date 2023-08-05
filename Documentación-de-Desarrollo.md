@@ -41,6 +41,6 @@ Administración de escenas
 Básicamente, todos los sistemas que se repiten funcionan con managers
 
 ## MÉTODO DE IDEACIÓN DE ESCENAS:
-Pensar en un puzzle a efectos de gameplay (cuanto más creativo mejor, independientemente de la depresión)
-Pensar en cómo la depresión puede interferir a la hora de resolver el puzzle
-Pensar en cómo el jugador debe superar la depresión para poder seguir adelante con el puzzle 
+1. Pensar en un puzzle a efectos de gameplay (cuanto más creativo mejor, independientemente de la depresión)
+2. Pensar en cómo la depresión puede interferir a la hora de resolver el puzzle
+3. Pensar en cómo el jugador debe superar la depresión para poder seguir adelante con el puzzle 
