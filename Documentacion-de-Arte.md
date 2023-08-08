@@ -8,7 +8,7 @@ https://miro.com/welcomeonboard/U3dkODhjN3pWRUNYVzA4UmRuRXpZelR0RDNZMEFxdWRjRDV6
 ## Lista de arte
 
 
-personajes:
+### personajes:
 
 > Depresion (diferentes facetas)
 > > Depresion monstruosa
@@ -21,11 +21,16 @@ personajes:
 
 > El profesional
 
-props
+### props:
 
-escenario:
+> llave (etapa 3)
+> cuadro con papa lanzando rocas (etapa 2)
+> Piedritas (etapa 2)
 
-> Ciudad etapa 1
+
+### Escenario:
+
+> Ciudad tetrica Etapa 1
 > > Edificio 1
 > > Edificio 2
 > > Edificio 3
@@ -34,7 +39,7 @@ escenario:
 > > Auto 2
 > > Semaforo
 
-> Cuarto protagonista etapa 2
+> Cuarto protagonista Etapa 2
 > > Cama
 > > Escritorio
 > > Foto ex con y sin depresion
@@ -42,10 +47,32 @@ escenario:
 > interludio
 > > Gafas que se le dan al protagonista
 
-> Recepcion Edificio etapa 3 
+> Recepcion Edificio Etapa 3 
 > > ascensores
 > > botones ascensor 
-> > 
+> > Pasillo
+> > puertas
+> > caja
+> > candado
+
+> interludio 2
+> > cuarto del Profesional
+> > objetos varios decorativos
+
+> balcon edificio Etapa 4
+> > balcon 
+> > puente debil
+> > partes puente
+> > puente nuevo
+> > edificio enfrente
+> > elemento elixir
+> > escalera de mano
+> > partes escalera de mano
+> > palanca
+> > partes palanca 
+> > vigas de acero
+
+> Etapa 5
 
 
 
