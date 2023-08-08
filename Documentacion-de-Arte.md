@@ -16,6 +16,8 @@ personajes:
 
 > personajes que ayudan al personaje principal (Fantasmitas)
 
+> El profesional
+
 props
 
 escenario:
@@ -34,9 +36,9 @@ escenario:
 > > Escritorio
 > > Foto ex con y sin depresion
 
-> paisaje oscuro etapa 3
-> > Piedras
-> > Arboles
+> interludio
+> > Gafas que se le dan al protagonista
+> > 
 
 
 
