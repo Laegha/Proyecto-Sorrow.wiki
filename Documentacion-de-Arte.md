@@ -11,6 +11,9 @@ https://miro.com/welcomeonboard/U3dkODhjN3pWRUNYVzA4UmRuRXpZelR0RDNZMEFxdWRjRDV6
 personajes:
 
 > Depresion (diferentes facetas)
+> > Depresion monstruosa
+> > Depresion humanoide
+> > Depresion Gato
 
 > brazos personaje principal (no cuerpo)
 
@@ -38,6 +41,10 @@ escenario:
 
 > interludio
 > > Gafas que se le dan al protagonista
+
+> Recepcion Edificio etapa 3 
+> > ascensores
+> > botones ascensor 
 > > 
 
 
