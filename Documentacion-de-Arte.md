@@ -10,69 +10,69 @@ https://miro.com/welcomeonboard/U3dkODhjN3pWRUNYVzA4UmRuRXpZelR0RDNZMEFxdWRjRDV6
 
 ### personajes:
 
-> Depresion (diferentes facetas)
-> > Depresion monstruosa
-> > Depresion humanoide
-> > Depresion Gato
+- Depresion (diferentes facetas)
+  - Depresion monstruosa
+  - Depresion humanoide
+  - Depresion Gato
 
-> brazos personaje principal (no cuerpo)
+- brazos personaje principal (no cuerpo)
 
-> personajes que ayudan al personaje principal (Fantasmitas)
+- personajes que ayudan al personaje principal (Fantasmitas)
 
-> El profesional
+- El profesional
 
 ### props:
 
-> llave (etapa 3)
-> cuadro con papa lanzando rocas (etapa 2)
-> Piedritas (etapa 2)
+- llave (etapa 3)
+- cuadro con papa lanzando rocas (etapa 2)
+- Piedritas (etapa 2)
 
 
 ### Escenario:
 
-> Ciudad tetrica Etapa 1
-> > Edificio 1
-> > Edificio 2
-> > Edificio 3
-> > Calle
-> > Auto 1
-> > Auto 2
-> > Semaforo
+- Ciudad tetrica Etapa 1
+  - Edificio 1
+  - Edificio 2
+  - Edificio 3
+  - Calle
+  - Auto 1
+  - Auto 2
+  - Semaforo
 
-> Cuarto protagonista Etapa 2
-> > Cama
-> > Escritorio
-> > Foto ex con y sin depresion
+- Cuarto protagonista Etapa 2
+  - Cama
+  - Escritorio
+  - Foto ex con y sin depresion
 
-> interludio
-> > Gafas que se le dan al protagonista
+- interludio
+  - Gafas que se le dan al protagonista
 
-> Recepcion Edificio Etapa 3 
-> > ascensores
-> > botones ascensor 
-> > Pasillo
-> > puertas
-> > caja
-> > candado
+- Recepcion Edificio Etapa 3 
+  - ascensores
+  - botones ascensor 
+  - Pasillo
+  - puertas
+  - caja
+  - candado
 
-> interludio 2
-> > cuarto del Profesional
-> > objetos varios decorativos
+- interludio 2
+  - cuarto del Profesional
+  - objetos varios decorativos
 
-> balcon edificio Etapa 4
-> > balcon 
-> > puente debil
-> > partes puente
-> > puente nuevo
-> > edificio enfrente
-> > elemento elixir
-> > escalera de mano
-> > partes escalera de mano
-> > palanca
-> > partes palanca 
-> > vigas de acero
+- balcon edificio Etapa 4
+  - balcon 
+  - puente debil
+  - partes puente
+  - puente nuevo
+  - edificio enfrente
+  - elemento elixir
+  - escalera de mano
+  - partes escalera de mano
+  - palanca
+  - partes palanca 
+  - vigas de acero
 
-> Etapa 5
+- Etapa 5
 
 
 
