@@ -32,4 +32,4 @@ Calcular horas disponibles, Presupuesto horas - Estimacion = llego o no llego
 
 ## kanban
 
-hacknplan.com
+https://miro.com/app/board/uXjVMLfbPWA=/
